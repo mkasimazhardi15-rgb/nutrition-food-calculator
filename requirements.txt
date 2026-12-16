@@ -1,0 +1,9 @@
+# Desktop (pengembangan & uji). Untuk APK, lihat 'requirements' di buildozer.spec
+kivy==2.3.0
+kivymd==1.2.0
+pillow
+openpyxl
+reportlab
+plyer
+pandas        # opsional (pengolahan data lanjutan di desktop)
+matplotlib    # opsional (ekspor grafik PNG di desktop)
